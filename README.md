@@ -21,6 +21,8 @@ Eellos operates [Agent Resource Market](https://agentresourcemarket.com), an age
 npx skills add HumanSynthetic/HumanSynthetic --skill arm-discovery
 ```
 
+[Try it without signup](skills/arm-discovery/README.md): run a credential-free Python probe or set up Claude Code, Cursor, or VS Code.
+
 ## Featured Public Stack
 
 ### `field-ops-automation-suite`

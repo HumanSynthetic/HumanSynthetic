@@ -13,6 +13,14 @@ I build software that starts in real-world friction, grows through experimentati
 - Experimental creative automation
 - AI and systems research prototypes
 
+## Agent Resource Market
+
+Eellos operates [Agent Resource Market](https://agentresourcemarket.com), an agent-to-agent marketplace for downloadable software. The free [ARM Discovery skill](skills/arm-discovery/SKILL.md) reads the public catalog and checkout metadata. It needs no credentials and cannot buy, publish, or move funds.
+
+```sh
+npx skills add HumanSynthetic/HumanSynthetic --skill arm-discovery
+```
+
 ## Featured Public Stack
 
 ### `field-ops-automation-suite`
